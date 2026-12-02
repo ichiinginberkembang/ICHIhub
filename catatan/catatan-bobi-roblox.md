@@ -47,3 +47,17 @@ Catatan: pembagian paragraf ke scene ini berdasarkan urutan naskah. Cocokkan lag
 - Rencana hemat: gambar pakai GPT Image 2.5 Sunburst (Scene 1 sekitar 10 kredit, Scene 2-8 sekitar 12 kredit tiap gambar, total sekitar 94 kredit)
 - Animasi: Vivix W1, sekitar 25 kredit per klip, 8 klip sekitar 200 kredit
 - Opsi paling murah: gambar saja, gerakan zoom/pan dan VO digabung di CapCut
+- UPDATE: OpenArt DITINGGALKAN (kredit nggak cukup). Pindah ke alternatif gratis di Hugging Face.
+
+## Status terbaru (3 Des 2026)
+- VO: sudah jadi di ElevenLabs (2 take, flow di atas). Tinggal dipilih take terbaik dan diunduh.
+- Konektor Hugging Face sudah tersambung di Claude (akun `Ichiocha2244`), gratis.
+- Space HF yang relevan (hasil `dynamic_space discover`):
+  - Gambar: `mcp-tools/FLUX.1-Krea-dev` (kualitas), `mcp-tools/Qwen-Image-Fast` (cepat), `evalstate/flux1_schnell` (tes cepat)
+  - Edit/konsistensi karakter: `mcp-tools/FLUX.1-Kontext-Dev`
+  - Gambar jadi video: `zerogpu-aoti/wan2-2-fp8da-aoti-faster`
+  - Transisi awal-akhir: `mcp-tools/wan-2-2-first-last-frame`
+- Risiko: kuota GPU harian dan antrean di Space gratis; konsistensi wajah Bobi lebih susah.
+- Rencana: bikin Scene 1 dulu, lalu Scene 2-8 lewat FLUX Kontext dari Scene 1, animasi pakai Wan 2.2, VO + gabung di CapCut.
+- BELUM ADA: ciri visual Bobi dan suasana kamar (gambar OpenArt lama tidak terbaca). Perlu dari user sebelum Scene 1.
+- Repo notes ini bisa di-push (izin GitHub sudah beres).
